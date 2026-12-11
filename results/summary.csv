@@ -1,0 +1,5 @@
+class,n,pct_flag_exact_1e6,pct_flag_chisq_1e6,pct_flag_exact_1e3,pct_flag_chisq_1e3,median_F
+clean,1500,0.0,0.0,0.1,0.2,-0.0
+rare (clean),400,0.0,0.5,0.0,2.5,-0.006
+het dropout artefact,100,33.0,38.0,87.0,89.0,0.142
+two populations mixed,100,68.0,69.0,98.0,98.0,0.167
